@@ -5,3 +5,4 @@ One row per stormdesk epic snapshot (stormcentral#2035): this repository's code 
 | Snapshot | Day | Rust code | Test functions | Agent hours | Lines per hour | Window (since the last snapshot) |
 |---|---|---|---|---|---|---|
 | [2026-12-26](https://github.com/glennswest/stormdesk/blob/HEAD/docs/reports/stormdesk-size-report-2026-12-26.pdf) | Saturday | 0 | 0 | 0.5 | 0 | 1 commits, +0 net / 0 added lines in 0.5 h (0 net, 0 added per hour); claude claude-opus-5-6 |
+| [2026-12-27](https://github.com/glennswest/stormdesk/blob/HEAD/docs/reports/stormdesk-size-report-2026-12-27.pdf) | Sunday | 0 | 0 | 0.5 | 0 | no commits |
